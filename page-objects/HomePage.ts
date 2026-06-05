@@ -14,7 +14,7 @@ export class HomePage extends BasePage{
     this.loginBtn = page.getByRole('button').nth(2);
     this.forGamersBtn = page.getByRole('link', { name: 'Рішення для геймерів' });
     this.readySolutionsBtn = page.getByRole('tab', { name: 'Готові рішення' });
-    this.forGamersPCBuilderBtn = page.getByRole('link', { name: 'Конфігуратор ПК для геймерів' });
+    this.forGamersPCBuilderBtn = page.getByRole('link', { name: 'Конфігуратор ПК для геймера' });
   }
 
   async gotoTheWebsite() {
