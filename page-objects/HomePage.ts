@@ -11,6 +11,12 @@ export class HomePage extends BasePage{
   readonly markdownBtn: Locator;
   readonly contactsBtn: Locator;
   readonly tradeBtn: Locator;
+  readonly forGamersBtn: Locator;
+  readonly readySolutionsBtn: Locator;
+  readonly forPCBuilderBTN: Locator;
+  readonly forDesignersBtn: Locator;
+  readonly forStreamingBtn: Locator;
+  readonly forBusinessBtn: Locator;
 
   constructor(page: Page) {
     super(page);
@@ -23,6 +29,12 @@ export class HomePage extends BasePage{
     this.markdownBtn = page.getByRole('banner').getByRole('link', { name: 'Уцінка' });
     this.contactsBtn = page.getByRole('banner').getByRole('link', { name: 'Контакти' });
     this.tradeBtn = page.getByRole('link', { name: 'Trade-in', exact: true });
+    this.forGamersBtn = page.getByRole('link', { name: 'Рішення для геймерів' });
+    this.readySolutionsBtn = page.getByRole('tab', { name: 'Готові рішення' });
+    this.forPCBuilderBTN = page.getByRole('tab', { name: 'Комплектуючі до ПК' });
+    this.forDesignersBtn = page.getByRole('link', { name: 'Рішення для дизайнерів' });
+    this.forStreamingBtn = page.getByRole('link', { name: 'Рішення для стрімінгу' });
+    this.forBusinessBtn = page.getByRole('link', { name: 'Рішення для бізнесу' })
   }
 
   async gotoTheWebsite() {
@@ -95,5 +107,29 @@ async clickContactsBtn() {
 
 async clickTradeBtn() {
   await this.tradeBtn.click();
+}
+
+async clickForGamesBtn() {
+  await this.forGamersBtn.click();
+}
+
+async clickreadySolutionsBtn() {
+  await this.readySolutionsBtn.click();
+}
+
+async clickforPCBuilderBTN() {
+  await this.forPCBuilderBTN.click();
+}
+
+async clickforDesignersBtn() {
+  await this.forDesignersBtn.click();
+}
+
+async clickforStreamingBtn() {
+  await this.forStreamingBtn.click();
+}
+
+async clickforBusinessBtn() {
+  await this.forBusinessBtn.click();
 }
 }

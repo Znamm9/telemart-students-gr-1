@@ -49,46 +49,85 @@ test.describe('Verify buttons on main page', () => {
 test.describe('Click buttons on main page', () => {
 
     test('Click login button', async ({ page }) => {
-    const homePage = new HomePage(page);
-    await homePage.gotoTheWebsite();
-    await homePage.clickLoginBtn();
+        const homePage = new HomePage(page);
+        await homePage.gotoTheWebsite();
+        await homePage.clickLoginBtn();
 
-});
-    
-test('Click buyers button', async ({ page }) => {
-    const homePage = new HomePage(page);
-    await homePage.gotoTheWebsite();
-    await homePage.clickBuyersBtn();
-});
+    });
 
-test('Click shops button', async ({ page }) => {
-    const homePage = new HomePage(page);
-    await homePage.gotoTheWebsite();
-    await homePage.clickBuyersBtn();
-});
+    test('Click buyers button', async ({ page }) => {
+        const homePage = new HomePage(page);
+        await homePage.gotoTheWebsite();
+        await homePage.clickBuyersBtn();
+    });
 
-test('Click sale button', async ({ page }) => {
-    const homePage = new HomePage(page);
-    await homePage.gotoTheWebsite();
-    await homePage.clickSaleBtn();
+    test('Click shops button', async ({ page }) => {
+        const homePage = new HomePage(page);
+        await homePage.gotoTheWebsite();
+        await homePage.clickBuyersBtn();
+    });
 
-});
+    test('Click sale button', async ({ page }) => {
+        const homePage = new HomePage(page);
+        await homePage.gotoTheWebsite();
+        await homePage.clickSaleBtn();
 
-test('Click markdown button', async ({ page }) => {
-    const homePage = new HomePage(page);
-    await homePage.gotoTheWebsite();
-    await homePage.clickMarkdownBtn();
-});
+    });
 
-test('Click contscts button', async ({ page }) => {
-    const homePage = new HomePage(page);
-    await homePage.gotoTheWebsite();
-    await homePage.clickContactsBtn();
-});
+    test('Click markdown button', async ({ page }) => {
+        const homePage = new HomePage(page);
+        await homePage.gotoTheWebsite();
+        await homePage.clickMarkdownBtn();
+    });
 
-test('Click trade button', async ({ page }) => {
-    const homePage = new HomePage(page);
-    await homePage.gotoTheWebsite();
-    await homePage.clickTradeBtn();
-}); 
+    test('Click contscts button', async ({ page }) => {
+        const homePage = new HomePage(page);
+        await homePage.gotoTheWebsite();
+        await homePage.clickContactsBtn();
+    });
+
+    test('Click trade button', async ({ page }) => {
+        const homePage = new HomePage(page);
+        await homePage.gotoTheWebsite();
+        await homePage.clickTradeBtn();
+    });
+
+    test.describe('Verify buttons on main page solutions', () => {
+        test('Verify solutions button for gamers', async ({ page }) => {
+            const homePage = new HomePage(page);
+            await homePage.gotoTheWebsite();
+            await homePage.clickForGamesBtn();
+            await expect(page).toHaveURL('https://telemart.ua/ua/main-for-gamers.html');
+            await homePage.clickreadySolutionsBtn();
+            await expect(homePage.forPCBuilderBTN).toBeVisible();
+        });
+
+    });
+    test('Verify solutions button for design', async ({ page }) => {
+        const homePage = new HomePage(page);
+        await homePage.gotoTheWebsite();
+        await homePage.clickforDesignersBtn();
+        await expect(page).toHaveURL('https://telemart.ua/ua/main-for-design.html');
+        await homePage.clickreadySolutionsBtn();
+        await expect(homePage.forPCBuilderBTN).toBeVisible();
+    });
+
+    test('Verify solutions button for streaming', async ({ page }) => {
+        const homePage = new HomePage(page);
+        await homePage.gotoTheWebsite();
+        await homePage.clickforStreamingBtn();
+        await expect(page).toHaveURL('https://telemart.ua/ua/main-for-stream.html');
+        await homePage.clickreadySolutionsBtn();
+        await expect(homePage.forPCBuilderBTN).toBeVisible();
+    });
+
+    test('Verify solutions button fot business', async ({ page }) => {
+        const homePage = new HomePage(page);
+        await homePage.gotoTheWebsite();
+        await homePage.clickforBusinessBtn();
+        await expect(page).toHaveURL('https://telemart.ua/ua/main-for-business.html');
+        await homePage.clickreadySolutionsBtn();
+        await expect(homePage.forPCBuilderBTN).toBeVisible();
+
+    });
 }); 
