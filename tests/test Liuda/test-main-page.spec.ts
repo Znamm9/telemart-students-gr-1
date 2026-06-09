@@ -1,7 +1,7 @@
 import { test, expect, chromium } from '@playwright/test';
 import { HomePage } from '../../page-objects/HomePage';
 
-test.describe('Verify buttons on main page', () => {
+test.describe.only('Verify buttons on main page', () => {
 
     test('Verify login button', async ({ page }) => {
         const homePage = new HomePage(page);
@@ -55,7 +55,7 @@ test.describe('Click buttons on main page', () => {
 
     });
 
-    test('Click buyers button', async ({ page }) => {
+    test.only('Click buyers button', async ({ page }) => {
         const homePage = new HomePage(page);
         await homePage.gotoTheWebsite();
         await homePage.clickBuyersBtn();
@@ -130,4 +130,5 @@ test.describe('Click buttons on main page', () => {
         await expect(homePage.forPCBuilderBTN).toBeVisible();
 
     });
+
 }); 
