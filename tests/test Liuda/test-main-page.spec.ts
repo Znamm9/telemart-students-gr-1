@@ -1,7 +1,7 @@
 import { test, expect, chromium } from '@playwright/test';
 import { HomePage } from '../../page-objects/HomePage';
 
-test.describe.only('Verify buttons on main page', () => {
+test.describe('Verify buttons on main page', () => {
 
     test('Verify login button', async ({ page }) => {
         const homePage = new HomePage(page);
@@ -55,7 +55,7 @@ test.describe('Click buttons on main page', () => {
 
     });
 
-    test.only('Click buyers button', async ({ page }) => {
+    test('Click buyers button', async ({ page }) => {
         const homePage = new HomePage(page);
         await homePage.gotoTheWebsite();
         await homePage.clickBuyersBtn();
