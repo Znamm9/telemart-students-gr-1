@@ -8,6 +8,6 @@ export class BasePage {
   }
 
   async gotoTheWebsite() {
-    await this.page.goto('https://telemart.ua/');
+    await this.page.goto('https://telemart.ua/ua/');
   }
 }
